@@ -10,7 +10,7 @@ The model is trained using 200 decision trees to improve classification performa
 
 | Area | Tools |
 |---|---|
-| Language | Python 3.x |
+| Language | Python 3.12 |
 | Data Processing | Pandas, NumPy |
 | Machine Learning | Scikit-Learn |
 | Model | Random Forest Classifier |
